@@ -1,0 +1,6 @@
+{
+  "name": "SHUBH SALES & SERVICES — Technician Case Management Portal",
+  "description": "Case dispatch, field technician visit outcome tracking, billing reconciliation, and case closure verification portal for home-appliance sales & repair services in Katargam, Surat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
